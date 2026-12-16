@@ -1,0 +1,32 @@
+{
+  "name": "@k03mad/pi-prompt-codex-image",
+  "version": "0.1.0",
+  "description": "A /codex-image prompt for Pi that generates and edits images with Codex CLI",
+  "keywords": [
+    "codex-cli",
+    "image-editing",
+    "image-generation",
+    "pi-package",
+    "pi-prompt"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "Kirill Molchanov <k03.mad@gmail.com>"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k03mad/pi-prompt-codex-image.git"
+  },
+  "files": [
+    "prompts/codex-image.md",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "prompts": [
+      "./prompts/codex-image.md"
+    ]
+  }
+}
