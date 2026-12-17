@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1]
+
+### Changed
+
+- The README menu now links to npm packages on npm and repositories on GitHub.
+
 ## [0.1.0]
 
 - Add `/codex-image` to generate images from a description or edit an image from a local file or URL with Codex CLI.

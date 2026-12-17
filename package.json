@@ -1,6 +1,6 @@
 {
   "name": "@k03mad/pi-prompt-codex-image",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A /codex-image prompt for Pi that generates and edits images with Codex CLI",
   "keywords": [
     "codex-cli",
